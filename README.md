@@ -1,10 +1,16 @@
-# Desktop, commerce & blockchain
+# Software engineering portfolio
 
 **English** · [Русский](README.ru.md)
 
-Applications in C#, TypeScript, Python and PHP. Each repository includes runnable source, tests, interface previews and a requirements audit.
+Windows and web applications in C#, TypeScript, Python and PHP, covering commerce, financial workflows, interactive editors and developer tools.
 
-## Projects
+## Replay Board
+
+**Video demo · 33 seconds · no audio.** Watch a diagram take shape in the editor, then rewind the recording and inspect a block while playback is paused.
+
+https://github.com/user-attachments/assets/00e96ca7-c86f-42ee-b5ba-213429257a54
+
+## Public projects
 
 | Project | Stack | What it does |
 | --- | --- | --- |
@@ -15,6 +21,14 @@ Applications in C#, TypeScript, Python and PHP. Each repository includes runnabl
 | [Escrow Workbench](https://github.com/alexsashka1771/escrow-workbench) | PHP 8.2+ · PDO SQLite · BTC/XMR exact units · State machine | A Bitcoin/Monero escrow workflow engine with a desktop settlement desk. The local sandbox makes funding, confirmation thresholds, buyer release, disputes, freezes and payout reconciliation executable and inspectable. |
 | [Chain Desk](https://github.com/alexsashka1771/chain-desk) | React · TypeScript · Vite · ethers · Solana web3.js | A multi-chain portfolio terminal with precise asset units and a separate live read-only mode. The deterministic sandbox has two independent accounts, persisted activity and reviewable staking intents; optional injected EVM/Phantom connections read public native balances. |
 
+## Private projects
+
+| Project | Stack | What it does |
+| --- | --- | --- |
+| CodeHead | Python · FastAPI · PostgreSQL · React · Three.js | A local 3D workspace for software delivery workflows. Its demo saves queued tasks, author approvals, QA results and repair history. |
+| VK Content Studio | TypeScript · React · Express · SQLite · VK API | A web editor and VK bot for generating posts, creating branded covers and saving drafts. Publishing requires confirmation. |
+| [Replay Board](#replay-board) | React · TypeScript · Vite · SVG · IndexedDB | A whiteboard studio for recording edits and playing them back on a timeline. Viewers can pause, seek and explore the diagram. Drafts autosave in the browser. |
+
 ## Engineering work
 
 - Money and assets: exact base units, transactions, idempotency and concurrency guards.
@@ -24,4 +38,4 @@ Applications in C#, TypeScript, Python and PHP. Each repository includes runnabl
 
 ## Reviewing the portfolio
 
-Start with a project README, run its local workflow and inspect docs/requirements-audit.md. External integrations are distinguished from simulations; provider mocks are not presented as completed production integrations.
+Public project READMEs include setup instructions, demo scenarios and requirements audits with verification results and integration status.
