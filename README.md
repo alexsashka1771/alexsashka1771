@@ -20,14 +20,9 @@ https://github.com/user-attachments/assets/00e96ca7-c86f-42ee-b5ba-213429257a54
 | [Consent Ledger](https://github.com/alexsashka1771/consent-ledger) | Python 3.11 · FastAPI · SQLite · Fernet · HMAC | An account-history integration sandbox with a complete consent lifecycle. A synthetic provider demonstrates OTP login, scoped balance/UPI/history reads, encrypted session tokens, pagination, revocation and signed event delivery without accessing a real financial account. |
 | [Escrow Workbench](https://github.com/alexsashka1771/escrow-workbench) | PHP 8.2+ · PDO SQLite · BTC/XMR exact units · State machine | A Bitcoin/Monero escrow workflow engine with a desktop settlement desk. The local sandbox makes funding, confirmation thresholds, buyer release, disputes, freezes and payout reconciliation executable and inspectable. |
 | [Chain Desk](https://github.com/alexsashka1771/chain-desk) | React · TypeScript · Vite · ethers · Solana web3.js | A multi-chain portfolio terminal with precise asset units and a separate live read-only mode. The deterministic sandbox has two independent accounts, persisted activity and reviewable staking intents; optional injected EVM/Phantom connections read public native balances. |
-
-## Private projects
-
-| Project | Stack | What it does |
-| --- | --- | --- |
-| CodeHead | Python · FastAPI · PostgreSQL · React · Three.js | A local 3D workspace for software delivery workflows. Its demo saves queued tasks, author approvals, QA results and repair history. |
-| VK Content Studio | TypeScript · React · Express · SQLite · VK API | A web editor and VK bot for generating posts, creating branded covers and saving drafts. Publishing requires confirmation. |
-| [Replay Board](#replay-board) | React · TypeScript · Vite · SVG · IndexedDB | A whiteboard studio for recording edits and playing them back on a timeline. Viewers can pause, seek and explore the diagram. Drafts autosave in the browser. |
+| [CodeHead](https://github.com/alexsashka1771/codehead) | Python · FastAPI · PostgreSQL · React · Three.js | A local 3D workspace for coordinating software development. It stores projects, the task queue and event history in PostgreSQL and lets the project author approve the architecture. |
+| [VK Content Studio](https://github.com/alexsashka1771/fmit-vk-post-bot) | TypeScript · React · Express · SQLite · VK API | A web editor and VK bot for generating posts, creating branded covers and saving drafts. Publishing requires confirmation. |
+| [Replay Board](https://github.com/alexsashka1771/ReplayBoard) | React · TypeScript · Vite · SVG · IndexedDB | A whiteboard studio for recording and replaying edits. Viewers can pause, seek and explore the diagram. Drafts autosave in the browser. [Video demo](#replay-board) |
 
 ## Engineering work
 
@@ -38,4 +33,4 @@ https://github.com/user-attachments/assets/00e96ca7-c86f-42ee-b5ba-213429257a54
 
 ## Reviewing the portfolio
 
-Public project READMEs include setup instructions, demo scenarios and requirements audits with verification results and integration status.
+Open a project README for setup instructions, demo scenarios and verification commands.
